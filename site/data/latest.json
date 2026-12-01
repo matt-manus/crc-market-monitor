@@ -1,137 +1,153 @@
 {
   "status": "live",
-  "asOf": "2026-11-27",
-  "updatedAt": "2026-11-28T13:46:55.603403+00:00",
+  "asOf": "2026-11-30",
+  "updatedAt": "2026-12-01T23:24:23.344845+00:00",
   "source": "Massive 日線資料 · SEC SIC 分類",
   "message": "",
   "summary": {
-    "date": "2026-11-27",
-    "up4": 327,
-    "down4": 10,
-    "sma20Pct": 49.3,
-    "sma20N": 1786,
-    "sma50Pct": 50.0,
-    "sma50N": 1753,
-    "spyAtr": -1.22,
-    "qqqAtr": -1.62,
-    "mliReturn": 2.08,
-    "mliUpPct": 88.0,
-    "mliN": 133,
-    "universeN": 1826,
-    "analysisN": 1703,
+    "date": "2026-11-30",
+    "up4": 353,
+    "down4": 111,
+    "sma20Pct": 47.6,
+    "sma20N": 2416,
+    "sma50Pct": 48.4,
+    "sma50N": 2240,
+    "spyAtr": -0.96,
+    "qqqAtr": -1.33,
+    "mliReturn": 1.1,
+    "mliUpPct": 48.0,
+    "mliN": 171,
+    "universeN": 2523,
+    "analysisN": 2416,
     "sp500Close": null,
     "industry": [
       {
-        "name": "Software & IT Services",
-        "leaderN": 31,
-        "leaderShare": 23.3,
-        "poolShare": 9.5,
-        "penetration": 19.1,
-        "excess": 13.8
+        "name": "Biotech & Pharma",
+        "leaderN": 38,
+        "leaderShare": 22.2,
+        "poolShare": 8.2,
+        "penetration": 19.2,
+        "excess": 14.0
       },
       {
-        "name": "Biotech & Pharma",
-        "leaderN": 26,
-        "leaderShare": 19.5,
-        "poolShare": 8.9,
-        "penetration": 17.2,
-        "excess": 10.7
+        "name": "Software & IT Services",
+        "leaderN": 33,
+        "leaderShare": 19.3,
+        "poolShare": 8.2,
+        "penetration": 16.8,
+        "excess": 11.1
       },
       {
         "name": "Retail",
         "leaderN": 18,
-        "leaderShare": 13.5,
-        "poolShare": 5.2,
-        "penetration": 20.5,
-        "excess": 8.4
+        "leaderShare": 10.5,
+        "poolShare": 4.2,
+        "penetration": 17.6,
+        "excess": 6.3
       },
       {
         "name": "Unclassified",
-        "leaderN": 9,
-        "leaderShare": 6.8,
-        "poolShare": 17.6,
-        "penetration": 3.0,
-        "excess": -10.8
+        "leaderN": 17,
+        "leaderShare": 9.9,
+        "poolShare": 27.1,
+        "penetration": 2.6,
+        "excess": -17.2
+      },
+      {
+        "name": "Health Care Services",
+        "leaderN": 10,
+        "leaderShare": 5.8,
+        "poolShare": 1.7,
+        "penetration": 23.8,
+        "excess": 4.1
+      },
+      {
+        "name": "Consumer Products",
+        "leaderN": 10,
+        "leaderShare": 5.8,
+        "poolShare": 7.8,
+        "penetration": 5.3,
+        "excess": -1.9
       },
       {
         "name": "Business Services",
         "leaderN": 9,
-        "leaderShare": 6.8,
-        "poolShare": 3.7,
-        "penetration": 14.3,
-        "excess": 3.1
+        "leaderShare": 5.3,
+        "poolShare": 3.5,
+        "penetration": 10.7,
+        "excess": 1.8
       },
       {
-        "name": "Consumer Products",
-        "leaderN": 9,
-        "leaderShare": 6.8,
-        "poolShare": 8.8,
-        "penetration": 6.0,
-        "excess": -2.0
+        "name": "Banks & Financial Services",
+        "leaderN": 7,
+        "leaderShare": 4.1,
+        "poolShare": 12.7,
+        "penetration": 2.3,
+        "excess": -8.6
       },
       {
-        "name": "Health Care Services",
-        "leaderN": 8,
-        "leaderShare": 6.0,
-        "poolShare": 1.7,
-        "penetration": 27.6,
-        "excess": 4.3
+        "name": "Transportation & Logistics",
+        "leaderN": 6,
+        "leaderShare": 3.5,
+        "poolShare": 2.9,
+        "penetration": 8.6,
+        "excess": 0.6
+      },
+      {
+        "name": "Instruments & Medical Devices",
+        "leaderN": 6,
+        "leaderShare": 3.5,
+        "poolShare": 3.6,
+        "penetration": 7.0,
+        "excess": -0.1
       },
       {
         "name": "Computer Hardware",
         "leaderN": 5,
-        "leaderShare": 3.8,
-        "poolShare": 5.1,
-        "penetration": 5.7,
-        "excess": -1.3
-      },
-      {
-        "name": "Instruments & Medical Devices",
-        "leaderN": 5,
-        "leaderShare": 3.8,
-        "poolShare": 3.9,
-        "penetration": 7.6,
-        "excess": -0.1
+        "leaderShare": 2.9,
+        "poolShare": 4.1,
+        "penetration": 5.1,
+        "excess": -1.1
       },
       {
         "name": "Industrial Materials",
-        "leaderN": 4,
-        "leaderShare": 3.0,
-        "poolShare": 5.6,
-        "penetration": 4.2,
-        "excess": -2.6
+        "leaderN": 5,
+        "leaderShare": 2.9,
+        "poolShare": 5.2,
+        "penetration": 4.0,
+        "excess": -2.3
       },
       {
-        "name": "Transportation & Logistics",
+        "name": "Professional Services",
         "leaderN": 3,
-        "leaderShare": 2.3,
-        "poolShare": 3.2,
-        "penetration": 5.6,
-        "excess": -0.9
-      },
-      {
-        "name": "Banks & Financial Services",
-        "leaderN": 3,
-        "leaderShare": 2.3,
-        "poolShare": 14.0,
-        "penetration": 1.3,
-        "excess": -11.7
+        "leaderShare": 1.8,
+        "poolShare": 0.5,
+        "penetration": 23.1,
+        "excess": 1.2
       },
       {
         "name": "Petroleum Refining",
         "leaderN": 2,
-        "leaderShare": 1.5,
-        "poolShare": 3.9,
-        "penetration": 3.0,
-        "excess": -2.4
+        "leaderShare": 1.2,
+        "poolShare": 3.1,
+        "penetration": 2.6,
+        "excess": -2.0
       },
       {
-        "name": "Professional Services",
+        "name": "Insurance",
         "leaderN": 1,
-        "leaderShare": 0.8,
-        "poolShare": 0.5,
-        "penetration": 11.1,
-        "excess": 0.2
+        "leaderShare": 0.6,
+        "poolShare": 2.3,
+        "penetration": 1.8,
+        "excess": -1.7
+      },
+      {
+        "name": "Telecom & Media",
+        "leaderN": 1,
+        "leaderShare": 0.6,
+        "poolShare": 1.5,
+        "penetration": 2.7,
+        "excess": -0.9
       }
     ],
     "industrySource": "SEC submissions SIC mapped to CRC fixed taxonomy",
@@ -143,6 +159,20 @@
     }
   },
   "history": [
+    {
+      "date": "11-30",
+      "up4": 353,
+      "down4": 111,
+      "sma20Pct": 47.6,
+      "sma50Pct": 48.4,
+      "spyAtr": -0.96,
+      "qqqAtr": -1.33,
+      "mliReturn": 1.1,
+      "mliUpPct": 48.0,
+      "mliN": 171,
+      "universeN": 2523,
+      "sp500Close": null
+    },
     {
       "date": "11-27",
       "up4": 327,
@@ -408,134 +438,136 @@
       "mliN": 216,
       "universeN": 2526,
       "sp500Close": null
-    },
-    {
-      "date": "10-30",
-      "up4": 86,
-      "down4": 537,
-      "sma20Pct": 57.9,
-      "sma50Pct": 46.8,
-      "spyAtr": -1.23,
-      "qqqAtr": -2.26,
-      "mliReturn": -0.72,
-      "mliUpPct": 37.4,
-      "mliN": 257,
-      "universeN": 2512,
-      "sp500Close": null
     }
   ],
   "industry": [
     {
-      "name": "Software & IT Services",
-      "leaderN": 31,
-      "leaderShare": 23.3,
-      "poolShare": 9.5,
-      "penetration": 19.1,
-      "excess": 13.8
+      "name": "Biotech & Pharma",
+      "leaderN": 38,
+      "leaderShare": 22.2,
+      "poolShare": 8.2,
+      "penetration": 19.2,
+      "excess": 14.0
     },
     {
-      "name": "Biotech & Pharma",
-      "leaderN": 26,
-      "leaderShare": 19.5,
-      "poolShare": 8.9,
-      "penetration": 17.2,
-      "excess": 10.7
+      "name": "Software & IT Services",
+      "leaderN": 33,
+      "leaderShare": 19.3,
+      "poolShare": 8.2,
+      "penetration": 16.8,
+      "excess": 11.1
     },
     {
       "name": "Retail",
       "leaderN": 18,
-      "leaderShare": 13.5,
-      "poolShare": 5.2,
-      "penetration": 20.5,
-      "excess": 8.4
+      "leaderShare": 10.5,
+      "poolShare": 4.2,
+      "penetration": 17.6,
+      "excess": 6.3
     },
     {
       "name": "Unclassified",
-      "leaderN": 9,
-      "leaderShare": 6.8,
-      "poolShare": 17.6,
-      "penetration": 3.0,
-      "excess": -10.8
+      "leaderN": 17,
+      "leaderShare": 9.9,
+      "poolShare": 27.1,
+      "penetration": 2.6,
+      "excess": -17.2
+    },
+    {
+      "name": "Health Care Services",
+      "leaderN": 10,
+      "leaderShare": 5.8,
+      "poolShare": 1.7,
+      "penetration": 23.8,
+      "excess": 4.1
+    },
+    {
+      "name": "Consumer Products",
+      "leaderN": 10,
+      "leaderShare": 5.8,
+      "poolShare": 7.8,
+      "penetration": 5.3,
+      "excess": -1.9
     },
     {
       "name": "Business Services",
       "leaderN": 9,
-      "leaderShare": 6.8,
-      "poolShare": 3.7,
-      "penetration": 14.3,
-      "excess": 3.1
+      "leaderShare": 5.3,
+      "poolShare": 3.5,
+      "penetration": 10.7,
+      "excess": 1.8
     },
     {
-      "name": "Consumer Products",
-      "leaderN": 9,
-      "leaderShare": 6.8,
-      "poolShare": 8.8,
-      "penetration": 6.0,
-      "excess": -2.0
+      "name": "Banks & Financial Services",
+      "leaderN": 7,
+      "leaderShare": 4.1,
+      "poolShare": 12.7,
+      "penetration": 2.3,
+      "excess": -8.6
     },
     {
-      "name": "Health Care Services",
-      "leaderN": 8,
-      "leaderShare": 6.0,
-      "poolShare": 1.7,
-      "penetration": 27.6,
-      "excess": 4.3
+      "name": "Transportation & Logistics",
+      "leaderN": 6,
+      "leaderShare": 3.5,
+      "poolShare": 2.9,
+      "penetration": 8.6,
+      "excess": 0.6
+    },
+    {
+      "name": "Instruments & Medical Devices",
+      "leaderN": 6,
+      "leaderShare": 3.5,
+      "poolShare": 3.6,
+      "penetration": 7.0,
+      "excess": -0.1
     },
     {
       "name": "Computer Hardware",
       "leaderN": 5,
-      "leaderShare": 3.8,
-      "poolShare": 5.1,
-      "penetration": 5.7,
-      "excess": -1.3
-    },
-    {
-      "name": "Instruments & Medical Devices",
-      "leaderN": 5,
-      "leaderShare": 3.8,
-      "poolShare": 3.9,
-      "penetration": 7.6,
-      "excess": -0.1
+      "leaderShare": 2.9,
+      "poolShare": 4.1,
+      "penetration": 5.1,
+      "excess": -1.1
     },
     {
       "name": "Industrial Materials",
-      "leaderN": 4,
-      "leaderShare": 3.0,
-      "poolShare": 5.6,
-      "penetration": 4.2,
-      "excess": -2.6
+      "leaderN": 5,
+      "leaderShare": 2.9,
+      "poolShare": 5.2,
+      "penetration": 4.0,
+      "excess": -2.3
     },
     {
-      "name": "Transportation & Logistics",
+      "name": "Professional Services",
       "leaderN": 3,
-      "leaderShare": 2.3,
-      "poolShare": 3.2,
-      "penetration": 5.6,
-      "excess": -0.9
-    },
-    {
-      "name": "Banks & Financial Services",
-      "leaderN": 3,
-      "leaderShare": 2.3,
-      "poolShare": 14.0,
-      "penetration": 1.3,
-      "excess": -11.7
+      "leaderShare": 1.8,
+      "poolShare": 0.5,
+      "penetration": 23.1,
+      "excess": 1.2
     },
     {
       "name": "Petroleum Refining",
       "leaderN": 2,
-      "leaderShare": 1.5,
-      "poolShare": 3.9,
-      "penetration": 3.0,
-      "excess": -2.4
+      "leaderShare": 1.2,
+      "poolShare": 3.1,
+      "penetration": 2.6,
+      "excess": -2.0
     },
     {
-      "name": "Professional Services",
+      "name": "Insurance",
       "leaderN": 1,
-      "leaderShare": 0.8,
-      "poolShare": 0.5,
-      "penetration": 11.1,
-      "excess": 0.2
+      "leaderShare": 0.6,
+      "poolShare": 2.3,
+      "penetration": 1.8,
+      "excess": -1.7
+    },
+    {
+      "name": "Telecom & Media",
+      "leaderN": 1,
+      "leaderShare": 0.6,
+      "poolShare": 1.5,
+      "penetration": 2.7,
+      "excess": -0.9
     }
   ],
   "industryStatus": "crc_sic_v1",
@@ -546,7 +578,6 @@
     "withSic": 2251
   },
   "leaderTrend": [
-    0.0,
     0.0,
     0.0,
     0.0,
@@ -671,6 +702,7 @@
     4.9,
     5.4,
     5.7,
-    7.3
+    7.3,
+    6.8
   ]
 }
